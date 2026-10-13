@@ -1,0 +1,440 @@
+> This page is copied from [`docs/pages.md`](https://github.com/easly1989/cloudbank/blob/main/docs/pages.md) whenever it changes. To correct it, open a pull request on that file.
+
+# Using CloudBank, page by page
+
+What each page is for and what it can do. New to CloudBank? Start with
+[Getting started](Getting-started), which sets up a wallet from scratch.
+
+The sidebar groups the pages into **Money**, **Planning**, **Insights** and
+**Wallet data**. You can reorder, hide or regroup them under **Settings →
+Appearance → Navigation**.
+Every page also has a short tour: the **?** in its header plays it.
+
+- [Dashboard](#dashboard)
+- [Accounts](#accounts)
+- [Transactions (the register)](#transactions-the-register)
+- [Templates](#templates)
+- [Tags](#tags)
+- [Rules](#rules)
+- [Categories, payees and currencies](#categories-payees-and-currencies)
+- [Schedules](#schedules)
+- [Budget](#budget)
+- [Goals](#goals)
+- [Reports](#reports)
+- [Vehicles](#vehicles)
+- [Review](#review)
+- [Search](#search)
+- [Settings](#settings)
+
+## Dashboard
+
+- **The overview.** The period buttons (Month to All time) set the span for the
+  figures at the top: the balance today, what came in, what went out, and the
+  share you kept.
+- **What the balance adds up.** The balance, here and beside the wallet in the
+  sidebar, is the sum of the wallet's accounts. Its label says how many ("4 of 6
+  accounts" when some are closed or set to stay out of the totals); click it, or
+  the wallet, to see each account's share.
+- **What wants your attention.** When something needs you, like an overdue bill
+  or bank transactions to review, a card says so and links to it.
+- **Widgets.** Below the overview, widgets show your accounts, the budget, where
+  your money goes, what is scheduled and more.
+- **Customise.** Drag widgets to move them, resize them, hide the ones you don't
+  use and add others. **Tidy** closes the gaps; **Reset** restores the default
+  layout.
+- **Add transaction** records one without leaving the dashboard.
+
+## Accounts
+
+- **The list.** Every account, grouped by type, with three balances:
+  - **Reconciled**: what the bank has confirmed, the reconciled transactions;
+  - **Today**: that plus what you have entered up to today;
+  - **Future**: that plus what is dated ahead.
+
+  Under each name are the bank and the date the account was last reconciled.
+  Each type has a band with its subtotals, and the **Total** is at the foot, in
+  the wallet's base currency at the latest rates. A balance under the account's
+  minimum shows in amber; a minimum of 0 means none is set. The **Closed**
+  filter, there once you have closed an account, brings closed accounts back.
+- **Opening one.** A click on an account opens its register. Its **⋯** menu
+  also has **Edit account**, **Reconcile** (the register, reconciling) and
+  **Delete account**.
+- **Adding and editing.** **Add account** creates one, and **Edit account**
+  opens it in a sheet beside the page. Besides the fields described in
+  [Getting started](Getting-started#4-add-your-accounts), the sheet can
+  leave the account out of the totals (here and on the dashboard), the budget
+  or the reports, and keeps notes.
+- **Valuations.** Asset and investment accounts, such as a house or a
+  portfolio, record what they are worth over time under **⋯ → Valuations**.
+- **Deleting.** Deleting an account deletes its transactions with it. To stop
+  using an account but keep its history, tick **Closed** instead.
+
+## Transactions (the register)
+
+The register lists one account's transactions, newest first, with the running
+balance. With more than one account, the account's name at the top of the page
+switches between them.
+
+- **Adding.** **Add transaction**, or press **N**, opens the entry sheet. See
+  [Getting started](Getting-started#6-record-transactions).
+- **Editing.**
+  - Double-click a row to edit it.
+  - Right-click a row for more: **Edit**, **Duplicate**, **Mark cleared**,
+    **Mark reconciled**, **Save as template** and **Delete**.
+  - When you edit a transaction, you can attach files to it, such as a receipt.
+- **Status.** Click a row's status to cycle it.
+- **Several rows at once.** Tick rows to select them, then **Edit** sets a
+  category, payee, payment mode, tags or status on all of them. **Delete**
+  removes them.
+- **Filters.**
+  - The **Filters** button opens a panel beside the register (a sheet on a
+    phone) that narrows it by:
+    - dates and amounts;
+    - payee, category and tags;
+    - text;
+    - status, or uncategorised only;
+    - transfers;
+    - whether future rows show.
+  - The button shows how many filters are on, and its red **×** clears them
+    all. At the top of the panel, each active filter is a chip you can remove
+    on its own.
+- **Columns.** The columns button chooses which columns show. Drag a column's
+  edge to resize it. CloudBank remembers your choice.
+- **Privacy.** The eye button hides names and amounts, for when someone is
+  looking over your shoulder.
+- **⋯ (More actions).**
+  - **Reconcile.** Tick off a statement against the register. See
+    [Getting started](Getting-started#7-keep-it-matching-the-bank).
+  - **Transfer.** Money moving between two of your accounts. It creates one
+    entry in each; with different currencies, give the amount sent and the
+    amount received. Deleting either entry deletes both.
+- **Import** brings in a bank file. See [Importing transactions](Import).
+- **Linked accounts.** When the account is linked to a bank, the header shows
+  when it last synced and a **Sync** button. A **to review** button appears when
+  the bank sent something that needs you. See [Automatic bank sync](Bank-sync)
+  and [Review](#review).
+
+## Templates
+
+A template is a transaction you enter more than once, such as the weekly shop or
+the monthly rent, saved to fill in the entry sheet.
+
+- **Saving one.** Right-click a transaction in the register and choose **Save as
+  template**. You can also use **Save as template** in the entry sheet's **⋯**
+  menu.
+- **Using one.** In the entry sheet, the **⋯** menu lists your templates; picking
+  one fills in the sheet. The transaction you save remembers the template it
+  came from.
+- **The Templates page** shows them in two groups:
+  - **For quick entry**: the ones you pick yourself, the most used first, with
+    how many times each was used in the last twelve months and when last.
+    Clicking one opens it in a sheet beside the page, where every field it fills
+    in can be changed, tags and info included. Changing a template leaves the
+    transactions already made from it as they are. **⋯ → Delete** removes it.
+  - **Behind a schedule**: the ones a schedule posts, with how often it comes
+    round and when next. They open in [Schedules](#schedules), where the
+    schedule and its template are changed or deleted together.
+- **Add template** makes one from scratch. A template with splits, or a
+  transfer, only has its name and memo changed on this page.
+
+## Tags
+
+Tags are free labels on a transaction, such as *holiday* or *work*. A
+transaction can carry several, and reports can group spending by tag.
+
+- **Creating.** Tags are created as you type them on a transaction, or with
+  **Add tag** on the Tags page, ready for when you need one. Keep a tag to one
+  word if your data goes to or from HomeBank: its file separates tags with
+  spaces.
+- **The Tags page.** Every tag with the categories its transactions were mostly
+  in, how many there were, when it was last used and their amount over the last
+  12 months: money in and out together, as the reports by tag add them. Click a
+  column's heading to sort by it. Search by name, or show only the tags unused
+  in 12 months. A tag opens in a panel beside the page, where renaming it
+  renames it on every transaction; **See it in the reports** opens the reports
+  on that tag. **Merge** and **Delete** are in the ⋯ menu. Deleting a tag
+  removes it from its transactions but keeps the transactions.
+
+## Rules
+
+Rules fill in a transaction from what it says. For example: a payee containing
+*Supermarket* gets the category *Groceries*. Each rule is listed as the sentence
+it is, with how many of your transactions it matches today.
+
+- **When.** A rule looks in the memo, the payee, either of them, or the tags. It
+  matches text that **contains**, **is exactly**, or matches a **pattern**
+  (a regular expression), optionally with the same upper and lower case, and
+  optionally only in one account. On tags, it matches when any one of the
+  transaction's tags does.
+- **Then.** The rule sets a category, a payee, a payment mode and/or the info
+  field, and can add tags. It only ever adds tags: a transaction keeps the ones
+  it has.
+- **Use it.** Choose when the rule runs:
+  - **When I enter a transaction**, in the entry sheet;
+  - **On import and bank sync**. File imports run rules when you tick **Apply
+    import rules**.
+- **Order.** Rules are tried top to bottom, and the first match wins. Drag them
+  by the grip, or use **Move up** and **Move down** in the ⋯ menu (a right click
+  on a rule opens it too).
+- **The count.** How many of your transactions each rule is the first to match.
+  At **0×** it turns amber: a rule that never fires is one to delete, or one a
+  rule above is taking every match from, which the rule's line then says.
+- **The preview.** While you edit a rule, the sheet shows how many transactions
+  it would match, how many of those have no category yet, and the latest ones.
+  It is only a preview: nothing changes until you save.
+- **Applying.** A saved rule fills in what you enter or import from then on. To
+  fill in transactions you already have, use ▶ on a rule (**Apply to its
+  transactions**), or **Apply to existing** for every rule at once. Both only
+  fill in empty fields and add tags; nothing you have set is overwritten.
+
+## Categories, payees and currencies
+
+Three lists in **Wallet data** that the rest of the wallet picks from.
+
+- **Categories.** Two levels: a group, and the subcategories in it. The page
+  lists them in two sections, **Spending** and **Income**, each with its
+  transactions and its amount over the last 12 months and its share of the
+  section; one unused in that time says when it was last used. Search by name,
+  show one section, or show only the unused ones. On a computer **Rows / Index**
+  switches between rows and an index of the groups in columns, and the page
+  remembers your choice. A category opens in a panel beside the page: its name,
+  its group (move a subcategory to another group, or choose **None** to make it
+  a group of its own), whether it counts in the budget and shows in the
+  reports, and what it held in the last 12 months. **Merge** and **Delete** are
+  in the panel's ⋯ menu. Reports are built from categories.
+- **Payees.** Who you pay and who pays you, each with its transactions, when it
+  was last used and its amount over the last 12 months. Click a column's
+  heading to sort by it. A payee can carry a default category and a default
+  payment, which a new transaction from it starts with. One without a default
+  category shows the category it usually gets ("Usually Groceries") when that
+  holds at least half of its transactions; **Use it** makes it the default.
+  Search by name, or show only the payees without a default category or unused
+  in 12 months. A payee opens in a panel beside the page, which offers the same
+  suggestions for the category and the payment; **Merge** and **Delete** are in
+  its ⋯ menu.
+- **Currencies.** The currencies this wallet can use, the base first. Each
+  shows its rate against the base ("1 $ = 0,8807 €"), where the rate came from
+  (the ECB and its date, or **Typed by you**) and how many accounts are kept in
+  it. The ECB's rates arrive every day, and **Update rates now** fetches them at
+  once. **Add currency** picks one from the list, and its rate comes straight
+  away; for one the ECB does not publish, the panel stays open for you to type
+  it. A currency opens in a panel beside the page: its rate (with the other
+  way round), and how its amounts look: symbol, before or after, decimal mark,
+  thousands separator and decimals, with a preview. In its ⋯ menu, **Make it the
+  base currency** works every other rate out again against the new base, so
+  amounts keep their value; **Delete** waits until no account is kept in it.
+
+The entry sheet can also create a category or a payee as you type one it does
+not know.
+
+## Schedules
+
+Schedules are transactions that come round on their own: rent, a salary, a
+subscription, the bills. The page has two views, **Calendar** and **All
+schedules**, and **All / Out / In** shows everything, only money going out, or
+only money coming in.
+
+- **Calendar.** The month, with each occurrence on the day it falls and where it
+  stands:
+  - **Not registered**: the schedule has not posted it yet;
+  - **Registered**, **Cleared** or **Reconciled**: the status of the transaction
+    it became, even when it was registered months ahead;
+  - **Overdue**: its date has passed and it is not registered.
+
+  The figures above it give what is still to pay this month (everything not yet
+  reconciled), what is overdue, and what is coming in. Transfers between your
+  own accounts show on the calendar but are not counted as bills or income.
+- **Needs you.** Beside the calendar: occurrences that are overdue, or due within
+  the week and not set to post themselves. **Register** posts one as the
+  schedule describes it, and **Skip** passes over it. Under it, **Next up** lists
+  what comes after today.
+- **Opening an occurrence.**
+  - One still to register opens in a sheet, where you can change the amount, the
+    date or the status before registering it (a bill is rarely the same twice),
+    with the months before it for comparison.
+  - One already registered opens the register on its row, which is where it is
+    reconciled.
+- **All schedules.** One row per schedule: the amount, how it repeats, when it
+  is next due (and how far ahead it is registered), its mode, and where this
+  month's occurrence stands. The figures give what the schedules add up to per
+  month and per year. Click a row to edit it; its **⋯** menu posts now, skips,
+  edits or deletes it.
+- **Adding and editing.** **New schedule** opens a sheet beside the page: the
+  name, the amount, the account, how often and from when, and whether it posts
+  itself. **More details** holds the payee, category, memo, payment mode, the
+  weekend handling, **Post days early** and a limit on the number of occurrences.
+- **Weekend handling.** When a date falls on a weekend, keep it, move it to the
+  Friday before or the Monday after, or skip it.
+- **Mode.**
+  - **Post automatically** records the transaction on its date, or some days
+    early with **Post days early**.
+  - **Remind** records nothing: the occurrence waits under **Needs you**.
+- **Posting months ahead.** The wallet setting **Pre-register scheduled
+  transactions** posts upcoming ones up to three months in advance, the way
+  HomeBank does. It is under **Settings →** *your wallet*.
+
+## Budget
+
+A budget is how much you plan to spend in each category, set against what has
+actually gone.
+
+- **The period.** **Month** or **Year**, and ‹ › to step back or ahead. **⋯**
+  exports the page as CSV.
+- **The answer first.** What you have spent of what you planned, what is left,
+  the days to go, and how many categories are past their plan. The bar under it
+  is the whole budget.
+- **A line per budget.** Planned, spent and left, largest plan first, with a bar
+  each. A line past its plan shows in amber. The tick on the bars is where today
+  falls in the period: a bar past it is spending ahead of plan.
+  - **A budget on a parent** (Food) covers its subcategories that have no budget
+    of their own; one with its own budget (Food › Restaurants) is a line apart.
+  - **Still to come.** A transaction entered but dated after today counts
+    against the plan, since the money is committed, but shows lighter on the
+    bar and as "+ … to come" under what is spent.
+  - **Not in the budget.** Spending in categories with no budget is listed
+    apart, with **Add to budget** on each. It is not over anything and is not
+    added into the plan.
+  - **Expected income.** Budgets on income categories, when there are any, show
+    in a group of their own: what has come in and what is still to come.
+- **Editing a budget.** Click a line, or **Add to budget**, to open the sheet
+  beside the page.
+  - **The same every month** is one amount; **Month by month** is twelve, for
+    spending that changes with the seasons.
+  - **Every year**, or **only** the year on the page, for a year that costs more
+    or less. The other years keep their plan.
+  - **The last 12 months** shows what the category took each month against the
+    plan, and **Plan … a month** sets the average, rounded to 5.
+  - The line's **⋯** also opens its transactions in the reports, or removes it
+    from the budget.
+- **Categories and accounts** set to stay out of the budget are not counted.
+
+The dashboard's **Budget** widget shows this month at a glance, and the overview
+says when a category has gone past its plan.
+
+## Goals
+
+A goal is money you are putting aside for something, such as a holiday or a
+rainy-day fund. It is a note about money, not money: nothing here moves a
+balance, and the account a goal is kept in is only a reference.
+
+- **The figures.** What is set aside, across the goals still open; **To put
+  aside each month**, the monthly shares together, against what you put in
+  lately (in amber when it falls short); and **Free to spend**, the wallet's
+  balance less what is set aside.
+- **A row per goal.** Saved, the target and a bar, soonest date first.
+  **Getting there** says what a month makes its date, in amber when the last
+  three months fall short, and when you would get there at that pace. A goal
+  with no date says when you would get there, or that nothing went in lately.
+- **Putting money in.** **Put in** opens the sheet beside the page, starting
+  from this month's share; **Take out** is the same sheet the other way. Money
+  that reaches the target can close the goal with it.
+- **Reached goals** wait in a band of their own, still counted as set aside,
+  with **Close** on each. The overview reminds you of them.
+- **The history.** A closed goal, reached or given up on from its **⋯**, moves
+  to the history under the table and stops counting as set aside. Its money
+  stays as it was; **Reopen goal** brings it back.
+- **Editing a goal.** Click its row: its name, target, date, the account it is
+  kept in and a note, and every movement in and out, each deletable.
+
+Outside the page, the **Accounts** page and the register say how much an account
+holds for goals, in amber when it holds less, and the dashboard can carry a
+**Goals** widget from **Customise**.
+
+## Reports
+
+Reports answer four questions, one per tab. Pick the period at the top (Month to
+All time) and step through the periods with the arrows.
+
+- **Spending: where did the money go?**
+  - Spending or income over the period, by category, payee or tag.
+  - Each line is compared with the previous period.
+  - Click a line for its transactions, and open them in the register.
+  - Transfers between your own accounts are left out unless the filters say
+    otherwise.
+- **Cash flow: what came in, and what went out?**
+  - One bar per day, week, month, quarter or year.
+  - What was kept in each, and the running total.
+- **Balances: what do my accounts hold, and what will they?**
+  - The total balance over time, for all accounts or the ones you pick, with
+    what is scheduled.
+  - A warning when an account went under its minimum balance.
+- **Vehicle: what does a car cost?**
+  - The cost per kilometre and the fuel consumption, fill by fill. See
+    [Vehicles](#vehicles).
+
+**Filters** narrows every tab with the same filters as the register: payee,
+category, tags, amounts, text, status and transfers. The Balances tab also picks
+which accounts to add up. **Saved views** keep a tab, its period and its filters under a
+name, to come back to. Each tab downloads its figures as CSV and its chart as
+PNG.
+
+## Vehicles
+
+What each car, motorbike or van costs to run. A row per vehicle shows its last
+12 months:
+
+- what its fuel cost, and how many fills;
+- the kilometres driven, and what one cost;
+- the litres per 100 km;
+- the last fill: when, and the odometer then.
+
+Click a row to edit the vehicle's name, plate and notes, next to the same
+figures and its five latest fills. **Report** opens the **Vehicle** tab of the
+Reports page on it, fill by fill. The button gives way first when the page is
+narrow; ⋯ and a right click on the row have it too. Deleting a vehicle says
+how many payments it was linked to: they stay in the register, with no vehicle.
+
+To get a vehicle's fuel onto the page:
+
+1. **Add the vehicle** with **Add vehicle**. A name is enough.
+2. **Record each fill-up** as an ordinary transaction and pick the vehicle in
+   the entry sheet's **Vehicle** field, under **More details**. The field shows
+   once you have a vehicle.
+3. **Write the readings in the memo**, the way HomeBank does:
+   - `d=` the odometer reading;
+   - `v=` the volume;
+   - `p=` the price per unit, optional.
+
+   For example, `d=45210 v=38.5`. A dot or a comma works as the decimal
+   separator.
+
+Consumption is worked out between full fills. A fill-up without `v=` counts as
+partial: its distance carries on to the next full fill.
+
+## Review
+
+Review collects the imported and bank-synced transactions that need you:
+
+- **Needs a category.** Transactions that arrived without a category. Set one
+  and they leave the list.
+- **Possible duplicates.** Pairs that look like the same movement entered twice,
+  one from the bank and one by hand.
+  - **Keep this** merges the pair into the side you chose.
+  - **Not a duplicate** keeps both and stops asking.
+
+Review has no place in the sidebar. You reach it from the **to review** button in
+an account's register, and from the dashboard's list of what wants your
+attention.
+The link above its title takes you back there: to the register, or to the
+dashboard. When nothing is left to review, the page says so, with a button back.
+
+## Search
+
+**Search** at the top of the sidebar, or **Ctrl+K**, searches the whole wallet:
+memos, payees, categories and tags, across every account. Picking a result opens
+its account's register, searching for what you typed.
+
+## Settings
+
+The gear at the foot of the sidebar opens Settings. Its sections:
+
+| Section | What is there |
+| --- | --- |
+| **General** | Language, date format, start screen, default account, tours; which fields the entry sheet shows |
+| **Appearance** | Theme and accent, the balances shown, account balances in the sidebar, the footer; the sidebar's navigation |
+| *Your wallet* | Name, owner, pre-registered schedules, the bills category the dashboard's Bills widget lists |
+| **Security** | Two-factor sign-in, API tokens, notifications |
+| **Bank sync & AI** | Bank connections ([Automatic bank sync](Bank-sync)) and the optional AI category suggestions |
+| **Import & export** | Imports ([Importing transactions](Import)), exports, backups and a database check |
+| **People** | Administrators only: the people who can sign in |
+| **About** | The version, the licence and the source code; for administrators, whether a newer CloudBank is out and the switch for the daily check ([Upgrading](Backup#upgrading)) |
