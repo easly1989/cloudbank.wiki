@@ -10,6 +10,7 @@
 - [Using CloudBank, page by page](Pages)
 - [Importing transactions](Import)
 - [Automatic bank sync](Bank-sync)
+- [Bank mails](Bank-mails)
 
 **Running CloudBank**
 

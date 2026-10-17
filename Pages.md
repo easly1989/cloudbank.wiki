@@ -439,7 +439,7 @@ The gear at the foot of the sidebar opens Settings. Its sections:
 | *Your wallet* | Name, owner, pre-registered schedules, the bills category the dashboard's Bills widget lists |
 | **Security** | Two-factor sign-in, API tokens, notifications |
 | **Bank sync** | Bank connections ([Automatic bank sync](Bank-sync)) |
-| **Bank mails** | The bank's notification mails, read from one folder of a mailbox |
+| **Bank mails** | The bank's notification mails, read from one folder of a mailbox ([the guide](Bank-mails)) |
 | **AI** | The optional AI category suggestions, with your own key |
 | **Import & export** | Imports ([Importing transactions](Import)), exports, backups and a database check |
 | **People** | Administrators only: the people who can sign in |
