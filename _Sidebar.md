@@ -11,6 +11,7 @@
 - [Importing transactions](Import)
 - [Automatic bank sync](Bank-sync)
 - [Bank mails](Bank-mails)
+- [Notifications](Notifications)
 
 **Running CloudBank**
 

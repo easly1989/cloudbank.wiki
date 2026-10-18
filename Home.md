@@ -25,6 +25,8 @@ pull request: an edit made in the wiki is overwritten.
 - [Bank mails](Bank-mails): reading the bank's payment notices from a
   mailbox, with patterns you make by selecting text in a mail, or with the AI;
   and what happens when the bank's own row arrives.
+- [Notifications](Notifications): the bell, push, email and webhooks; which
+  events go where, and connecting Home Assistant.
 
 ## Running CloudBank
 
