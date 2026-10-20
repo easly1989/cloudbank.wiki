@@ -12,6 +12,7 @@
 - [Automatic bank sync](Bank-sync)
 - [Bank mails](Bank-mails)
 - [Notifications](Notifications)
+- [Schedules in your phone's calendar](Pages)
 
 **Running CloudBank**
 
