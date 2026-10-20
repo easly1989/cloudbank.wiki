@@ -27,6 +27,8 @@ pull request: an edit made in the wiki is overwritten.
   and what happens when the bank's own row arrives.
 - [Notifications](Notifications): the bell, push, email, Matrix, Telegram, Discord, Slack, ntfy, Gotify and webhooks; which
   events go where, and connecting Home Assistant.
+- [CloudBank in Home Assistant](Home-assistant): bills, this month's budget
+  and Review as sensors, read with an API token; balances only if you ask.
 - [Schedules in your phone's calendar](Pages#schedules): **Add to calendar**
   and how to subscribe on an iPhone, in Google Calendar or in Outlook.
 
