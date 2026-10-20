@@ -44,6 +44,9 @@ on, on that device, until you turn it off.
   the wallet, to see each account's share.
 - **What wants your attention.** When something needs you, like an overdue bill
   or bank transactions to review, a card says so and links to it.
+- **What the AI proposes.** A [budget proposal](#budget) or a
+  [savings proposal](#ai-insights) waiting for you shows under it, short, with a
+  link to the rows.
 - **Widgets.** Below the overview, widgets show your accounts, the budget, where
   your money goes, what is scheduled and more.
 - **Customise.** Drag widgets to move them, resize them, hide the ones you don't
@@ -470,10 +473,21 @@ reports** switched on, for a wallet the AI may work on.
   only writes the text. The thumbs say whether it helped.
 - **Earlier reports** are listed under it, named by their month, week or year;
   **Read** opens one.
-- **Open proposals**: a [budget proposal](#budget) or a
-  [subscription proposal](#schedules) waiting for you, with its rows; **Apply**
-  opens the budget sheet on Budget, **Update** or **Open** the schedule on
-  Schedules.
+- **Open proposals**: a [budget proposal](#budget), a
+  [subscription proposal](#schedules) or a savings proposal waiting for you,
+  with its rows; **Apply** and **Set budget** open the budget sheet on Budget,
+  **Update** or **Open** the schedule on Schedules.
+- **Savings the AI proposes.** With **Savings proposals** switched on in
+  Settings → AI, up to three categories you spent more on lately: the last
+  three complete months at least a fifth, and 10 a month, over the nine
+  before. The title says what going back to before would keep a month.
+  - **Set budget** opens the budget sheet on Budget at the earlier level,
+    rounded to 5; nothing is saved until you save it there.
+  - A category the budget proposal already has is left to it. **Later**,
+    **Ignore** and **Why?**, each month against the two averages, work as for
+    budget proposals.
+  - It is made monthly, after the budget proposal, and shows short on the
+    overview with **See the details**.
 - **Yours alone.** In a shared wallet the others see none of your reports.
 
 At this month's request limit, **Generate now** asks before going past it. A
@@ -555,7 +569,7 @@ The gear at the foot of the sidebar opens Settings. Its sections:
 | **Notifications** | Which events reach you, in the bell, by push on this device, by email, in Matrix, Telegram, Discord or Slack, through ntfy or Gotify, or through a webhook ([the guide](Notifications)); the bell itself sits in every page header |
 | **Bank sync** | Bank connections ([Automatic bank sync](Bank-sync)) |
 | **Bank mails** | The bank's notification mails, read from one folder of a mailbox ([the guide](Bank-mails)) |
-| **AI** | The optional AI, with your own key: the provider; which jobs it does (monthly reports, budget and subscription proposals, category suggestions, quick entry, reading [bank mails](Bank-mails)), each saying what it sends; on which wallets; the monthly request limit; the moving colours of the AI box; and the last 90 days of what was sent, word for word |
+| **AI** | The optional AI, with your own key: the provider; which jobs it does (monthly reports, budget, subscription and savings proposals, category suggestions, quick entry, reading [bank mails](Bank-mails)), each saying what it sends; on which wallets; the monthly request limit; the moving colours of the AI box; and the last 90 days of what was sent, word for word |
 | **Import & export** | Imports ([Importing transactions](Import)), exports, backups and a database check |
 | **People** | Administrators only: the people who can sign in |
 | **About** | The version, the licence and the source code; for administrators, whether a newer CloudBank is out and the switch for the daily check ([Upgrading](Backup#upgrading)) |
