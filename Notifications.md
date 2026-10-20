@@ -388,7 +388,7 @@ With `local_only: true`, Home Assistant accepts it only from your own network,
 so an administrator saves it; drop the `test` condition while you try it out.
 
 To show CloudBank's numbers as sensors instead, such as the bills due this
-week, see [CloudBank in Home Assistant](Home-assistant).
+week, see [CloudBank in Home Assistant](Home-Assistant).
 
 ## For the administrator: the mail server
 

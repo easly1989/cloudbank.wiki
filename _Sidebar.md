@@ -12,7 +12,9 @@
 - [Automatic bank sync](Bank-sync)
 - [Bank mails](Bank-mails)
 - [Notifications](Notifications)
-- [CloudBank in Home Assistant](Home-assistant)
+- [The AI, and what it sees](AI)
+- [CloudBank in Home Assistant](Home-Assistant)
+- [Adding from your phone](Pages)
 - [Schedules in your phone's calendar](Pages)
 
 **Running CloudBank**
