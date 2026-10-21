@@ -15,6 +15,7 @@
 - [The AI, and what it sees](AI)
 - [CloudBank in Home Assistant](Home-Assistant)
 - [Adding from your phone](Pages)
+- [Ask your data](Pages)
 - [Schedules in your phone's calendar](Pages)
 
 **Running CloudBank**
