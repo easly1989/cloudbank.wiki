@@ -42,6 +42,7 @@ thumbs say whether it helped.
 | **Savings proposals**: categories grown lately | [AI insights](Pages#ai-insights) and the overview |
 | **Goal proposals**: goals behind, or with no date | [Goals](Pages#goals) |
 | **Rule proposals**: payees you always file under one category, a rule each | [Rules](Pages#rules) |
+| **Payee cleanup**: raw bank names (AMZN MKTP IT*2K3) grouped under one clean name, with a rule for the next imports | [Payees](Pages#categories-payees-and-currencies) |
 | **Unusual transactions**: a payee far over its usual amount, a large new payee, a charge taken twice | [Review](Pages#review), the overview and the bell |
 | **Category suggestion**: one transaction's category, or a payee and a category for many at once | The entry sheet, and [Review](Pages#review) |
 | **Quick entry**: a sentence, or [text shared](Pages#adding-from-your-phone) from your phone, turned into the fields | The entry sheet |
@@ -61,6 +62,7 @@ Each job's switch says what it sends:
   its name and the figures behind the proposal. Never the transactions.
 - **Rule proposals**: for each payee proposed, its name, its category and how
   many of its transactions have it. Never an amount, a memo or a date.
+- **Payee cleanup**: the payee names only. Never an amount, a memo or a date.
 - **Unusual transactions**: for each expense flagged, the payee, the date and the
   amount, with the payee's usual amount. Never the memo.
 - **Category suggestion**: the payee and the amount, with your categories; in
