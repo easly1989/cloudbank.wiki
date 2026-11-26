@@ -275,7 +275,8 @@ widens it again).
   carrying the bank reference over), **edit** or **delete** a row, or mark it **"not
   a duplicate"** so it is never shown again.
 - **Not confirmed by the bank** lists transactions read from [bank mails](Bank-mails)
-  that the bank has not booked five days on, to merge into the bank's row or delete.
+  that the bank has not booked five days on, to merge into the bank's row or delete,
+  or to snooze until a day, when it comes back by itself.
 
 ## Current limitations
 
